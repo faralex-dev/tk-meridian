@@ -1,0 +1,219 @@
+/*
+Theme Name: Meridian Child Shamrock
+Template: shamrock
+
+*/
+
+/* импортируем стили родительской темы */
+@import url("../shamrock/style.css");
+
+/* Свои дополнительные стили */
+
+/* yoomoney виджет */
+.widget-shop {
+	padding: 0px!important;
+    background-color: #ffffff00!important;
+}
+
+.island {
+	display: none!important;
+}
+/* end yoomoney виджет */
+p {
+    margin: 0 0 12px 0;
+}
+
+#wrapper{
+	background-image: linear-gradient(to bottom,rgba(0, 173, 255, 0.27) 0%,rgba(0, 0, 0, 0) 120px);
+}
+
+
+.smr-nav-social li a[href*="t.me"]::before {
+  content: "\f2c6";
+}
+
+.smr-nav-social li a[href*="t.me"]:hover {
+  color: #4e729a;
+}
+
+
+
+#sample_slider .owl-prev{
+    z-index: 99;
+}
+
+#sample_slider .owl-next{
+    z-index: 99;
+}
+
+
+.sa_hover_container div h3 {
+    background-image: -moz-radial-gradient(50% 30px, circle cover, #000000a6, #0000);
+    background-image: -o-radial-gradient(50% 30px, circle cover, #000000a6, #0000);
+    background-image: -ms-radial-gradient(50% 30px, circle cover, #000000a6, #0000);
+    background-image: radial-gradient(50% 30px, circle cover, #000000a6, #0000);
+    background: -webkit-radial-gradient(50% 30px, circle cover, #000000a6, #0000);
+}
+.sa_hover_container div p {
+    /* IE9, iOS 3.2+ */
+    background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxIDEiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxsaW5lYXJHcmFkaWVudCBpZD0idnNnZyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwJSIgeTE9IjEwMCUiIHgyPSIwJSIgeTI9IjAlIj48c3RvcCBzdG9wLWNvbG9yPSIjMDAwMDAwIiBzdG9wLW9wYWNpdHk9IjEiIG9mZnNldD0iMCIvPjxzdG9wIHN0b3AtY29sb3I9IiMwMDAwMDAiIHN0b3Atb3BhY2l0eT0iMCIgb2Zmc2V0PSIxIi8+PC9saW5lYXJHcmFkaWVudD48cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSJ1cmwoI3ZzZ2cpIiAvPjwvc3ZnPg==);
+    background-image: -webkit-gradient(linear, 0% 100%, 0% 0%,color-stop(0, rgb(0, 0, 0)),color-stop(1, rgba(0, 0, 0, 0)));
+    /* Android 2.3 */
+    background-image: -webkit-repeating-linear-gradient(bottom,rgb(0, 0, 0) 0%,rgba(0, 0, 0, 0) 100%);
+    /* IE10+ */
+    background-image: repeating-linear-gradient(to top,rgb(0, 0, 0) 0%,rgba(0, 0, 0, 0) 100%);
+    background-image: -ms-repeating-linear-gradient(bottom,rgb(0, 0, 0) 0%,rgba(0, 0, 0, 0) 100%);
+    position: absolute;
+    bottom: 0;
+    text-align: right;
+    width: 100%;
+    margin: 0;
+    right: 0;
+    padding-right: 12px;
+    padding-top: 12px;
+}
+
+.su-custom-gallery-slide span {
+    font-size: 18px!important;
+    font-family: "PT Sans Narrow", sans-serif;
+}
+
+
+
+.white .sa_owl_theme .owl-nav .owl-next {
+    background: url(/wp-content/themes/images/icon_next.png) no-repeat center center !important;
+}
+
+.site-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.site-header .site-branding {
+    padding: 5px 0 10px;
+}
+
+.site-header .site-title {
+    font-size: 60px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.site-header .site-title img {
+    vertical-align: middle;
+    position: absolute;
+    left: 250px;
+    height: 115px;
+}
+
+body, .main-navigation ul ul {
+    background: #f2ffe657!important;
+}
+
+.entry-title {
+    font-size: 26px;
+    line-height: 34px;
+}
+
+.entry-content, .entry-footer {
+    padding: 0 10px;
+    overflow: auto;
+}
+
+.entry-header {
+    padding: 0 0 0 10px;
+}
+
+
+.w3all_li_widgetLastTopics{
+    border-color: #d34836;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.w3all_li_widgetLastTopics a{
+    font-weight: bold;
+}
+
+
+.post-thumbnail {
+    border-radius: 30px;
+    border-style: solid;
+    overflow: hidden;
+    border-color: #fafff6;
+}
+
+.bbp-topics-widget li{
+	border-style: solid;
+    border-radius: 10px;
+    padding: 5px;
+    border-color: #333333;
+	color: #868686;
+    font-size: small;
+}
+
+
+/*--------------------------------------------------------------
+## Responsive Navigation Settings
+--------------------------------------------------------------*/
+@media (max-width: 991px) {
+
+}
+/*--------------------------------------------------------------
+## Tablets General
+--------------------------------------------------------------*/
+@media (max-width: 1199px) {
+	.site-header .site-title img {
+    	left: 170px;
+	}
+}
+/*--------------------------------------------------------------
+## Smaller tablets
+--------------------------------------------------------------*/
+@media (max-width: 991px) {
+  .site-header .site-title img {
+    left: 260px;
+    top: 70px;
+    height: 45px;
+}
+.content-area.col-md-8 {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+}
+/*--------------------------------------------------------------
+## Mobile
+--------------------------------------------------------------*/
+@media (max-width: 620px) {
+	.site-header .site-title {
+    font-size: 54px;
+}
+
+.site-header .site-title img {
+    left: 335px;
+    top: 15px;
+    height: 45px;
+}
+
+
+}
+@media (max-width: 450px) {
+	
+	.site-header .site-description {
+    font-size: 16px;
+    margin-left: 45px;
+}
+
+.site-header .site-title {
+    font-size: 30px;
+}
+
+.site-header .site-title img {
+    left: 10px;
+    top: 40px;
+    height: 45px;
+}
+ 
+}
